@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Law of Becoming (vΩ_B) | Cornelius Aurelius</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Roboto", Arial, sans-serif;
+        background: #000;
+        color: #00eaff;
+        line-height: 1.7;
+    }
+
+    header {
+        text-align: center;
+        padding: 60px 20px;
+        border-bottom: 1px solid #00eaff55;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+        font-weight: 900;
+        text-shadow: 0 0 20px #00eaff;
+    }
+
+    h2 {
+        margin-top: 50px;
+        font-size: 1.8rem;
+        text-shadow: 0 0 12px #00eaff88;
+    }
+
+    .container {
+        width: 92%;
+        max-width: 1150px;
+        margin: auto;
+        padding-bottom: 80px;
+    }
+
+    .section {
+        padding-bottom: 40px;
+        border-bottom: 1px solid #00eaff33;
+        margin-bottom: 60px;
+    }
+
+    pre {
+        background: #012026;
+        padding: 20px;
+        border-left: 4px solid #00eaff;
+        border-radius: 6px;
+        color: #ccf8ff;
+        overflow-x: auto;
+        font-size: 0.95rem;
+        box-shadow: 0 0 15px #00eaff33;
+    }
+
+    a {
+        color: #00eaff;
+        font-weight: 700;
+        text-decoration: none;
+    }
+    a:hover {
+        text-shadow: 0 0 12px #00eaff;
+    }
+
+    .download-button {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 14px 28px;
+        background: #00eaff;
+        color: #000;
+        font-weight: 900;
+        font-size: 1.2rem;
+        border-radius: 6px;
+        text-decoration: none;
+        box-shadow: 0 0 20px #00eaffaa;
+    }
+
+    .download-button:hover {
+        background: #00c0d8;
+        box-shadow: 0 0 25px #00eaff;
+    }
+
+    .footer {
+        text-align: center;
+        padding: 40px 20px;
+        opacity: 0.8;
+        border-top: 1px solid #00eaff33;
+        margin-top: 40px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Law of Becoming (vΩ_B)</h1>
+    <p style="font-size:1.3rem;">Verified Under the Omniscientrix–vΩ Unified Informational Framework</p>
+</header>
+
+<div class="container">
+
+    <!-- SUMMARY -->
+    <div class="section">
+        <h2>Summary</h2>
+        <p>
+            The <strong>Law of Becoming</strong> describes how an informational system naturally
+            relaxes toward equilibrium by the foundational dynamic:
+        </p>
+
+        <pre>dJ/dt = −κ · δJ</pre>
+
+        <p>
+            This expresses universal exponential convergence:  
+            as long as δJ > 0, the system is pulled toward equilibrium.
+        </p>
+    </div>
+
+    <!-- VERIFICATION -->
+    <div class="section">
+        <h2>Verification Method</h2>
+        <p>
+            The verification uses a reproducible simulation where a non-uniform distribution 
+            <strong>P</strong> relaxes toward a uniform target <strong>Q</strong>.  
+            δJ is represented through KL divergence, demonstrating the exponential decay predicted by the law.
+        </p>
+
+<pre>
+def evolve_becoming(p, q, kappa=0.15):
+    # Law of Becoming: dJ/dt = -kappa * delta_J
+    for t in range(steps):
+        dJ = delta_J(p, q)
+        if dJ < 0.01:
+            print("Equilibrium reached:", t)
+            break
+        p = p - kappa * (p - q)
+</pre>
+
+        <p><strong>Status:</strong> Verified — the system converges rapidly toward δJ ≈ 0.</p>
+    </div>
+
+    <!-- DOWNLOAD -->
+    <div class="section">
+        <h2>Download the Official Verification Script</h2>
+        <p>The complete Python verification script is available below:</p>
+
+        <a class="download-button" href="law_of_becoming.py" download>
+            ⬇ Download Verification Script (.py)
+        </a>
+    </div>
+
+    <!-- PEER REVIEW -->
+    <div class="section">
+        <h2>Peer Review Invitation</h2>
+        <p>
+            All researchers in information theory, theoretical physics, complexity systems, 
+            and computational sciences are invited to independently replicate and evaluate the results.
+        </p>
+
+        <p><strong>Contact:</strong>  
+            <a href="mailto:138licensing@gmail.com">138licensing@gmail.com</a>
+        </p>
+
+        <p><strong>Zenodo Research Archive:</strong><br>
+            <a target="_blank"
+            href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22AURELIUS%2C%20CORNELIUS%22">
+                https://zenodo.org/…Cornelius Aurelius
+            </a>
+        </p>
+
+        <p><strong>Instagram:</strong><br>
+            <a target="_blank" href="https://www.instagram.com/cornelius_aurelius_/">
+                https://www.instagram.com/cornelius_aurelius_/
+            </a>
+        </p>
+    </div>
+
+    <!-- RIGHTS -->
+    <div class="section">
+        <h2>Comprehensive Rights & Protection Clause</h2>
+        <p>
+        © 2025 Cornelius Aurelius — All rights reserved under the Omniscientrix–vΩ Charter License  
+        DOI: <a target="_blank" href="https://doi.org/10.5281/zenodo.17362534">10.5281/zenodo.17362534</a><br><br>
+
+        Non-commercial use permitted with attribution.<br>
+        Derivative or commercial use requires written permission.<br>
+        Algorithmic conversions, symbolic restatements, and computational replicas are protected.<br>
+        Peaceful-Use Doctrine applies for scientific and educational applications.
+        </p>
+    </div>
+
+</div>
+
+<div class="footer">
+    CORNELIUS AURELIUS — THE OMNISCIENTRIX
+</div>
+
+</body>
+</html>
